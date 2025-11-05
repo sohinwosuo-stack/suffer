@@ -1,0 +1,139 @@
+body{
+    background-image: url(img2.jpg);
+}
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    background-image: linear-gradient( to right,  blue, red );
+    height: 30px;
+
+}
+.container a{
+    padding-bottom: cap;
+}
+
+
+.navbar-nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.nav-link{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-display: block;
+    padding-left: 2cap;
+    padding-right: 2cap;
+    padding-bottom: 2cap;
+    font-weight: bolder;
+    
+}
+.navbar-brand{
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    background-color:, 19);
+    font-weight: bold;
+    font-size: 25px;
+    
+
+}
+.navbar-brand:hover{
+    cursor: pointer;
+    transition: transform 150ms;
+    box-shadow: 0 0.4rem 1.4rem 0 blue;
+    transform: tranaslateY(-0.1rem);
+}
+.writing{
+    width: 500px;
+    padding-top: 2cap;
+    padding-left: 6cap;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.writing h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    display: flex;
+    justify-self: left;
+    color: whitesmoke;
+}
+.writing h4{
+color: white;
+font-family: sans-serif;
+font-weight: 900;
+
+
+
+}
+.full{
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.full img{
+    height: 500px;
+    border-radius: 300px;
+}
+
+.a{
+    text-decoration: none;
+    border: 0.7rem solid rgb( 86, 165, 235, 0.25);
+    width: 90px;
+    text-align: center;
+    background-color: rgb(120, 120, 223);
+    border-radius: 25px;
+    
+}
+.at{
+    display: flex;
+    justify-items: left;
+    justify-self: left;
+}
+.nav-link:hover{
+    cursor: pointer;
+    transition: transform 150ms;
+    box-shadow: 0 0.4rem 1.4rem 0 blue;
+    transform: tranaslateY(-0.1rem);
+}
+/*Second Part*/
+
+
+.at a:hover{
+    cursor: pointer;
+    transition: transform 150ms;
+    box-shadow: 0 0.4rem 1.4rem 0 blue;
+    transform: tranaslateY(-0.1rem);
+}  
+.second{    
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient( to top, blue, red, green);
+
+}
+.rit{
+    
+    box-shadow: 0ch, blue;
+    background-image: url(hand.jpg);
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    cursor: pointer;
+    transition: transform 150ms;
+    box-shadow: 0 0.4rem 1.4rem 0 blue;
+    transform: tranaslateY(-0.1rem);
+
+}
+
+
+
+
+
+
